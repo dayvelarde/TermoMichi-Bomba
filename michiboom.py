@@ -17,9 +17,4 @@ def tiempo(tiempo_restante):
   return tiempo_restante
 
 
-bienvenida()
-nivel()
-
-tiempo_restante = 60 
-tiempo_restante = tiempo(tiempo_restante)
-print("Tiempo actual:", tiempo_restante)
+# [Cambio: se retiraron las llamadas sueltas bienvenida(), nivel() y tiempo(60) del nivel superior para que solo se ejecuten desde el bucle principal]

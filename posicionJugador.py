@@ -13,6 +13,9 @@ def posicionJugador(posicion_actual, movimiento, dimensiones, tablero):
     if movimiento == "arriba":
         nueva_fila = fila - 1
         nueva_columna = columna
+    elif movimiento == "abajo":  # [Cambio: se añadió el movimiento hacia abajo]
+        nueva_fila = fila + 1
+        nueva_columna = columna
     elif movimiento == "izquierda":
         nueva_fila = fila
         nueva_columna = columna - 1
@@ -20,7 +23,7 @@ def posicionJugador(posicion_actual, movimiento, dimensiones, tablero):
         nueva_fila = fila
         nueva_columna = columna + 1
     else:
-        print("Movimiento no válido. Usa: arriba, izquierda o derecha.")
+        print("Movimiento no válido. Usa: arriba, izquierda o derecha.")  # [Cambio: puedes añadir "abajo" en el mensaje si lo deseas]
         return posicion_actual
     
     # Verificamos que la nueva posicion pertenezca al a las dimensiones del tablero 

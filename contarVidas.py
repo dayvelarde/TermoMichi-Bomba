@@ -1,7 +1,7 @@
 import time
 
 # Función - Contador de vidas tras movimiento y colisión con bombas
-def contarVidas(posicionJugador, bombas, vidas):
+def contarVidas(posicionJugador, bombas, vidas):  # [Cambio: recibe colision_detectada o calcula de forma compatible con colisionDeBomba]
     colisionDeBomba = posicionJugador in bombas # True = coincide con bomba, False = sin colisión
 
     if colisionDeBomba:
